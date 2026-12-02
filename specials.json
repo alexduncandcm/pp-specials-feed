@@ -2,13 +2,13 @@
  "updated": "2026-12-02T12:00:00-05:00",
  "campaigns": [
   {
-   "id": "ajzPGvo9TZNtGgvjkzEu",
-   "subject": "Giftmas Is Here! A Whole Month of Holiday Savings",
+   "id": "test-november-placeholder",
+   "subject": "November test placeholder",
    "preheader": "Unwrap exclusive specials, festive giveaways and secret savings all December long!",
    "heading": "December specials.",
    "dates": "December 1 to 31, 2026",
-   "sent": "2026-12-01",
-   "expires": "2026-12-31",
+   "sent": "2026-11-01",
+   "expires": "2026-11-30",
    "shop": "https://shop.physiciansplan.com/?utm_source=website&utm_medium=specials",
    "locations": "locations.html",
    "web": "https://link.msgsndr.com/email-preview/SMn9RfzvOqRTl1tUPccM/ajzPGvo9TZNtGgvjkzEu?time_stamp=1796138152569&exp=1827674152624&sig=d0fc55b7af71db2f19847bf2448b8ebc70ed796cc2602bb3fca5739c54301f4f",
